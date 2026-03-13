@@ -1,0 +1,12 @@
+.ColorfulSquare {
+  width: 100px;
+  height: 100px;
+  
+  display: block;
+  border: 2px solid black;
+}
+
+.colorInput{
+  display: flex;
+  flex-direction: column;
+}
